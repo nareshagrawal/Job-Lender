@@ -16,7 +16,7 @@ public class UserValidator implements Validator{
 	private final Pattern pattern=Pattern.compile("[a-zA-Z ]+");
 	private final Pattern patternPassword=Pattern.compile("^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9]).{4,8}$");
 	private final Pattern patternUserName=Pattern.compile("[a-zA-Z0-9 ]+");
-    private final Pattern patternemail=Pattern.compile("[a-zA-Z0-9_!#$%&’*+/=?`{|}~^.-]+@[a-zA-Z0-9.-]+$");
+    private final Pattern patternemail=Pattern.compile("[a-zA-Z0-9_!#$%&'*+/=?`{|}~^.-]+@[a-zA-Z0-9.-]+$");
 	
 	public boolean supports(Class<?> aClass) {
 		return User.class.isAssignableFrom(aClass);
