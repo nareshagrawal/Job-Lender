@@ -15,7 +15,7 @@ public class EmployeeValidator implements Validator {
 	private final Pattern pattern=Pattern.compile("[a-zA-Z ]+");
 	private final Pattern patternPhone=Pattern.compile("[1-9][0-9]{9}");
 	private final Pattern patternZip=Pattern.compile("[0-9]{5}");
-	private final Pattern patternemail=Pattern.compile("[a-zA-Z0-9_!#$%&’*+/=?`{|}~^.-]+@[a-zA-Z0-9.-]+$");
+	private final Pattern patternemail=Pattern.compile("[a-zA-Z0-9_!#$%&'*+/=?`{|}~^.-]+@[a-zA-Z0-9.-]+$");
 	private final Pattern patternGPA=Pattern.compile("[0-9][.][0-9]");
 	private final Pattern patternAddress=Pattern.compile("[a-zA-Z0-9 ,]+");
 	private final Pattern patternSkills=Pattern.compile("[a-zA-Z0-9 ,+]+");
